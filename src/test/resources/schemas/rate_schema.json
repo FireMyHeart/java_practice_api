@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "RateResponse",
+  "type": "object",
+
+  "required": ["amount", "grow", "scale"],
+
+  "properties": {
+    "amount": {
+      "type": "string",
+      "pattern": "^\\d+,\\d{4}$"
+    },
+    "grow": {
+      "type": "integer"
+    },
+    "scale": {
+      "type": "integer"
+    }
+  }
+}

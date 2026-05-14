@@ -11,7 +11,10 @@
       "pattern": "^\\d+,\\d{4}$"
     },
     "grow": {
-      "type": "integer"
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 1
+
     },
     "scale": {
       "type": "integer"
